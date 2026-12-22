@@ -385,7 +385,7 @@ I'm always interested in connecting with developers, researchers, and people bui
 <a href="https://x.com/amika_alankara/"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
 <a href="https://github.com/Amika1118"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://huggingface.co/WcLucifer"><img src="https://img.shields.io/badge/Hugging_Face-Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/></a>
-<a href="https://amika1118.github.io/amika-alankara-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-5145A0?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://amika-alankara-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-5145A0?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 <br/><br/>
 
