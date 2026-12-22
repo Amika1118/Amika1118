@@ -19,7 +19,7 @@
 
 <a href="https://www.linkedin.com/in/amika-ranmeth/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/Amika1118"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://amika1118.github.io/amika-alankara-portfolio/"><img src="https://img.shields.io/badge/-Portfolio-5145A0?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://amika-alankara-portfolio.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-5145A0?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:amika.alankara@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://x.com/amika_alankara/"><img src="https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://huggingface.co/WcLucifer"><img src="https://img.shields.io/badge/-Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
